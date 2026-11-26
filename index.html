@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Noura Seddouki – Data & IA</title>
+<meta name="description" content="Portfolio de Noura Seddouki, étudiante en Ingénierie des Données et Business Intelligence.">
+<style>
+  :root {
+    --bg: #faf9f6;
+    --text: #1f2328;
+    --muted: #5b6470;
+    --accent: #0f6e6e;
+    --card: #ffffff;
+    --line: #e4e2dc;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+  }
+  nav {
+    position: sticky; top: 0;
+    background: rgba(250, 249, 246, 0.92);
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid var(--line);
+    z-index: 10;
+  }
+  nav .wrap { display: flex; justify-content: space-between; align-items: center; padding: 14px 24px; }
+  nav .logo { font-weight: 700; color: var(--accent); text-decoration: none; }
+  nav ul { list-style: none; display: flex; gap: 20px; flex-wrap: wrap; }
+  nav a { color: var(--muted); text-decoration: none; font-size: 0.95rem; }
+  nav a:hover { color: var(--accent); }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 0 24px; }
+  header { padding: 90px 0 60px; }
+  header h1 { font-size: 2.6rem; line-height: 1.2; margin-bottom: 10px; }
+  header .role { font-size: 1.2rem; color: var(--accent); font-weight: 600; margin-bottom: 18px; }
+  header p { max-width: 620px; color: var(--muted); font-size: 1.05rem; }
+  .buttons { margin-top: 28px; display: flex; gap: 12px; flex-wrap: wrap; }
+  .btn {
+    display: inline-block; padding: 10px 20px; border-radius: 8px;
+    text-decoration: none; font-weight: 600; font-size: 0.95rem;
+  }
+  .btn.main { background: var(--accent); color: #fff; }
+  .btn.light { border: 1px solid var(--accent); color: var(--accent); }
+  section { padding: 50px 0; border-top: 1px solid var(--line); }
+  h2 { font-size: 1.6rem; margin-bottom: 24px; }
+  section > .wrap > p { margin-bottom: 14px; max-width: 700px; }
+  .item { margin-bottom: 24px; }
+  .item h3 { font-size: 1.1rem; }
+  .item .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 6px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 18px; }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+    padding: 22px; display: flex; flex-direction: column;
+  }
+  .card.big { grid-column: 1 / -1; }
+  .card .tag { font-size: 0.8rem; color: var(--accent); font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; }
+  .card h3 { font-size: 1.15rem; margin: 6px 0 10px; }
+  .card p { font-size: 0.95rem; margin-bottom: 10px; }
+  .card .result { background: #eef6f5; border-radius: 8px; padding: 10px 12px; font-size: 0.92rem; }
+  .tools { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 12px; }
+  .tools span { font-size: 0.8rem; background: #f0eee8; padding: 3px 9px; border-radius: 20px; color: var(--muted); }
+  .card a.link { margin-top: 10px; color: var(--accent); font-weight: 600; font-size: 0.92rem; text-decoration: none; }
+  .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; }
+  .skills div { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px; }
+  .skills strong { display: block; margin-bottom: 4px; color: var(--accent); }
+  .skills p { font-size: 0.93rem; color: var(--muted); }
+  ul.simple { padding-left: 20px; }
+  ul.simple li { margin-bottom: 6px; }
+  .contact a { color: var(--accent); }
+  footer { text-align: center; color: var(--muted); font-size: 0.85rem; padding: 30px 0; border-top: 1px solid var(--line); }
+  @media (max-width: 600px) {
+    header h1 { font-size: 2rem; }
+    nav ul { gap: 12px; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="#" class="logo">Noura S.</a>
+    <ul>
+      <li><a href="#apropos">À propos</a></li>
+      <li><a href="#experience">Expérience</a></li>
+      <li><a href="#projets">Projets</a></li>
+      <li><a href="#competences">Compétences</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header>
+  <div class="wrap">
+    <h1>Noura Seddouki</h1>
+    <div class="role">Étudiante en Ingénierie des Données et Business Intelligence</div>
+    <p>Je cherche un stage en Data Engineering, Business Intelligence ou Intelligence Artificielle. J'aime les projets concrets, où les données répondent à un vrai problème d'entreprise.</p>
+    <div class="buttons">
+      <a href="#projets" class="btn main">Voir mes projets</a>
+      <a href="CV_Noura_Seddouki.pdf" class="btn light" target="_blank">Télécharger mon CV</a>
+    </div>
+  </div>
+</header>
+
+<section id="apropos">
+  <div class="wrap">
+    <h2>À propos</h2>
+    <p>J'ai obtenu mon DUT en Intelligence Artificielle à l'EST Tétouan avec mention Très Bien. Aujourd'hui, je poursuis en Bachelor Ingénierie des Données et Business Intelligence.</p>
+    <p>Pendant mon stage chez Amendis, filiale de Veolia, j'ai travaillé sur de vraies données d'eau et d'électricité. C'est là que j'ai compris la différence entre un modèle qui marche dans un notebook et un outil qu'une équipe peut vraiment utiliser.</p>
+    <p>Je parle arabe, français, anglais et espagnol. En dehors des études, je fais du fitness et de la photographie.</p>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Expérience</h2>
+    <div class="item">
+      <h3>Stage technique – Amendis, Tétouan</h3>
+      <div class="meta">2026</div>
+      <p>Conception d'un système de supervision intelligent : détection des anomalies de consommation et prédiction de la consommation d'eau et d'électricité.</p>
+    </div>
+    <div class="item">
+      <h3>Stage d'initiation – Colainord, Tétouan</h3>
+      <div class="meta">2025</div>
+      <p>Analyse des processus finance et achats. Étude de solutions d'IA qui pourraient s'intégrer à SAP et Odoo.</p>
+    </div>
+    <h2 style="margin-top:36px">Formation</h2>
+    <div class="item">
+      <h3>Bachelor Ingénierie des Données et Business Intelligence</h3>
+      <div class="meta">EST Tétouan · en cours</div>
+    </div>
+    <div class="item">
+      <h3>DUT Intelligence Artificielle – Mention Très Bien</h3>
+      <div class="meta">EST Tétouan · 2024 – 2026</div>
+    </div>
+    <div class="item">
+      <h3>Baccalauréat Sciences Physiques – Mention Très Bien</h3>
+      <div class="meta">École Daoud · 2023 – 2024</div>
+    </div>
+  </div>
+</section>
+
+<section id="projets">
+  <div class="wrap">
+    <h2>Projets</h2>
+    <div class="grid">
+
+      <div class="card big">
+        <span class="tag">Stage · Amendis</span>
+        <h3>Système de supervision intelligente</h3>
+        <p><strong>Le problème :</strong> repérer les consommations anormales et anticiper la consommation des clients d'eau et d'électricité.</p>
+        <p><strong>Ce que j'ai fait :</strong> j'ai comparé plusieurs algorithmes, puis gardé Isolation Forest pour les anomalies et Random Forest pour la prédiction. En croisant les anomalies eau et électricité, j'ai repéré 7 clients suspects sur les deux réseaux à la fois. J'ai ensuite tout réuni dans une application : une API FastAPI, un tableau de bord web et un chatbot local.</p>
+        <div class="result">257 anomalies détectées sur l'eau, 249 sur l'électricité · R² de 0,756 (eau) et 0,789 (électricité)</div>
+        <div class="tools"><span>Python</span><span>scikit-learn</span><span>FastAPI</span><span>JavaScript</span><span>Ollama</span></div>
+        <a class="link" href="https://github.com/NouraS57/supervision-ia" target="_blank">Voir le code →</a>
+      </div>
+
+      <div class="card">
+        <span class="tag">Deep Learning</span>
+        <h3>Détection des maladies des plantes</h3>
+        <p>J'ai préparé un jeu d'images de plantes, puis entraîné et évalué un modèle MobileNet pour reconnaître les maladies.</p>
+        <div class="tools"><span>Python</span><span>MobileNet</span></div>
+      </div>
+
+      <div class="card">
+        <span class="tag">Data Engineering</span>
+        <h3>Pipeline de données avec Airflow</h3>
+        <p>À partir d'un jeu de données de cybersécurité de 40 000 lignes, j'ai construit un pipeline sous Airflow avec Docker. Les noms d'utilisateurs y sont pseudonymisés.</p>
+        <p>J'ai préparé une démonstration pour chaque notion clé : retry, reprise après panne, streaming simulé, ingestion API et SQL, UPSERT, ETL/ELT, backfilling et reprocessing.</p>
+        <div class="tools"><span>Apache Airflow</span><span>Docker</span><span>Python</span><span>SQL</span></div>
+      </div>
+
+      <div class="card">
+        <span class="tag">Machine Learning</span>
+        <h3>Détection de fraude bancaire</h3>
+        <p>J'ai analysé des transactions où les fraudes sont très rares, puis comparé plusieurs modèles. Le défi : avec des classes aussi déséquilibrées, l'accuracy ne veut plus rien dire, il faut d'autres métriques.</p>
+        <div class="tools"><span>Python</span><span>pandas</span><span>scikit-learn</span></div>
+      </div>
+
+      <div class="card">
+        <span class="tag">Application web</span>
+        <h3>Système de recommandation de films</h3>
+        <p>Application web qui suggère des films à partir des notes des utilisateurs, grâce au filtrage collaboratif.</p>
+        <div class="tools"><span>Python</span></div>
+      </div>
+
+      <div class="card">
+        <span class="tag">Front-end</span>
+        <h3>Quiz dynamique</h3>
+        <p>Quiz interactif avec minuterie, calcul du score et mode sombre/clair.</p>
+        <div class="tools"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+      </div>
+
+      <div class="card">
+        <span class="tag">IA</span>
+        <h3>Chatbot IA</h3>
+        <p>Chatbot qui répond à des questions simples.</p>
+        <div class="tools"><span>Python</span></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="competences">
+  <div class="wrap">
+    <h2>Compétences</h2>
+    <div class="skills">
+      <div><strong>Langages</strong><p>Python, SQL, JavaScript, HTML/CSS</p></div>
+      <div><strong>Web</strong><p>Flask, FastAPI, API REST</p></div>
+      <div><strong>Data & IA</strong><p>Machine Learning, Deep Learning, nettoyage et analyse de données</p></div>
+      <div><strong>Big Data & MLOps</strong><p>Apache Airflow, Hadoop, MLflow</p></div>
+      <div><strong>Bases de données</strong><p>PostgreSQL, MongoDB</p></div>
+      <div><strong>Outils</strong><p>Docker, Linux, Git/GitHub, SAP, Odoo</p></div>
+    </div>
+    <h2 style="margin-top:40px">Certifications</h2>
+    <ul class="simple">
+      <li>Introduction to Data and Data Science – 365 Data Science (2025)</li>
+      <li>Intro to AI Agents and Agentic AI – 365 Data Science (2025)</li>
+      <li>LLM Engineering with Streamlit and OpenAI – 365 Data Science (2025)</li>
+    </ul>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p>Une question, une offre de stage ? Écrivez-moi, je réponds avec plaisir.</p>
+    <p>Email : <a href="mailto:nouraseddouki77@gmail.com">nouraseddouki77@gmail.com</a></p>
+    <p>LinkedIn : <a href="https://www.linkedin.com/in/noura-seddouki-b98067354" target="_blank">noura-seddouki</a></p>
+    <p>GitHub : <a href="https://github.com/NouraS57" target="_blank">NouraS57</a></p>
+  </div>
+</section>
+
+<footer>© 2026 Noura Seddouki · Tétouan, Maroc</footer>
+
+</body>
+</html>
